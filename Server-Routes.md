@@ -1,0 +1,1 @@
+### All server routes and the API route they are found under
