@@ -1,4 +1,9 @@
-### Use this as a guide for the data. Details of seed information below.
+### Use this as a guide for the data.  
+### Details of seed information below.
+
+
+***
+
 
 ![data model](https://github.com/harakeke-2019/EDAMAME/blob/master/datamodel.png)
 
