@@ -1,3 +1,3 @@
 ### Database table structure
 
-![data model](https://imgur.com/Vn6q5Vk)
+![data model](https://github.com/harakeke-2019/EDAMAME/blob/master/datamodel.png)
