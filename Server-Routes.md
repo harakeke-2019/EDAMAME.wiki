@@ -31,13 +31,7 @@ Updates assessment evidence information in the database
   
 ## 🔐 Auth Routes 🔐
   
-All routes prefixed with `/api/v1/auth`  
- 
-### GET /signin  
-
-Returns the form for signing in
-
-`example return from postman here`    
+All routes prefixed with `/api/v1/auth`     
 
 ### POST /signin
   
@@ -45,11 +39,6 @@ Sends user sign in information
 
 `example data request used in postman here`  
 
-### GET /register  
-  
-Returns the form for registration
-
-`example return from postman here`  
   
 ### POST /register  
 
