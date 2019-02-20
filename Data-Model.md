@@ -1,3 +1,3 @@
 ### Database table structure
 
-![](https://imgur.com/Wre5pDW)
+![data model](https://imgur.com/Wre5pDW)
