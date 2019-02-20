@@ -1,13 +1,13 @@
-## Students View  
+## 📚 Students View 📚 
 
 ### /students/:id?=weekly
 ### /students/:id?=modules  
 
-## Individual Assessment View  
+## 📝 Individual Assessment View 📝 
 
 ### /assessment/:id
 
-## Auth
+## 🔐 Auth 🔐
 
 ### /signin
 ### /register
