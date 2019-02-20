@@ -1,7 +1,7 @@
 GET /
 Gets the bundle. All other non-api routes also return the bundle.
 
-## Students Dashboard View
+## 📚 Students Dashboard View 📚
   
 ### GET /students/:id?view=weekly  
 Returns the dashboard in weekly view for the individual student 
@@ -13,7 +13,7 @@ Returns the dashboard in modules view for the individual student
 
 `example return from postman here`
   
-## Individual Assessment View
+## 📝 Individual Assessment View 📝
   
 ### GET /assessments/:id  
  
@@ -27,7 +27,7 @@ Updates assessment evidence information in the database
 
 `example data request used in postman here`
   
-## Auth Routes
+## 🔐 Auth Routes 🔐
   
 All routes prefixed with `/api/v1/auth`  
  
