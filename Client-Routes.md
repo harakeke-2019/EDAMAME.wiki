@@ -1,7 +1,7 @@
 ## 📚 Students View 📚 
 
-### /students/:id?=weekly
-### /students/:id?=modules  
+### /students/:id?view=weekly
+### /students/:id?view=modules  
 
 ## 📝 Individual Assessment View 📝 
 
