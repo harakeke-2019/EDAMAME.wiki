@@ -1,5 +1,7 @@
-GET /
+**GET /**  
 Gets the bundle. All other non-api routes also return the bundle.
+
+***
 
 ## 📚 Students Dashboard View 📚
   
