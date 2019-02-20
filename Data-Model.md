@@ -1,3 +1,3 @@
 ### Database table structure
 
-![data model](docs/datamodel.png)
+![data model](./docs/datamodel.png)
