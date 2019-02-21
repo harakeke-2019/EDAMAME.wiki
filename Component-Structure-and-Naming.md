@@ -4,7 +4,11 @@
   contains child components ...
   - Header.jsx
   - ProgressBar.jsx
-  - OtherChildComponent?
+  - ProgressModule.jsx
+- DropdownModule.jsx
+
+![Dshboard](https://i.imgur.com/ai7bwHW.png)
+
 
 ## 📝 Assessments View 📝
 
