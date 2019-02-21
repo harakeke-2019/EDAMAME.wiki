@@ -79,7 +79,7 @@ id |title
 
 ### Exercises
 
-id | module_id | title 
+id | assessment_id | title 
 ---|-----------|------
 1 | 1 | https://github.com/dev-academy-challenges/taxonomic-routing
 2 | 2 | https://github.com/dev-academy-challenges/knex-relationships-stories
