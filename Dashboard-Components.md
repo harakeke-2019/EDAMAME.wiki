@@ -1,0 +1,1 @@
+![Dashboard Compisition](https://www.dropbox.com/s/2aczapzbridohuc/Dashboard-Component-Description.png?dl=0)
