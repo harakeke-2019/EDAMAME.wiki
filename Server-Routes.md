@@ -59,21 +59,25 @@ Creates user registration information in the database
 
 Returns specific cohort by cohort id
 
-`{
+```
+{
     "id": 1,
     "name": "Harakeke",
     "year": 2019,
     "campus": "Auckland"
-}`
+}
+```
 
 ### GET /cohorts
 
 Returns all cohorts in an array. Currently only returning name and year of each cohort.
 
-`[
+```
+[
     {
         "name": "Harakeke",
         "year": 2019
     }
-]`
+]
+```
 
