@@ -32,7 +32,9 @@ Updates assessment evidence information in the database
 ## Other Assessment Routes  
 
 ### GET /assessments  
-Returns all the assessment data
+Returns all the assessment data  
+
+`example return from postman here`  
   
 ## 🔐 Auth Routes 🔐
   
