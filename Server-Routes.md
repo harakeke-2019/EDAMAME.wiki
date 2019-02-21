@@ -22,7 +22,22 @@ Returns the dashboard in modules view for the individual student
 Returns the individual assessment and form for evidence 
 
 `example return from postman here`
-     
+[
+    {
+        "id": 1,
+        "module_id": 1,
+        "title": "1. Use Git and terminal commands to manage a code base",
+        "description": "desc",
+        "link": "link",
+        "week_day": "weekday",
+        "student_id": 1,
+        "assessment_id": 1,
+        "status_id": 4,
+        "evidence": "evidence",
+        "date_modified": "date"
+    }
+]
+
 ### PUT /assessments/:id  
   
   
