@@ -1,1 +1,0 @@
-![Dashboard Components](https://i.imgur.com/eVHjQ0Q.png)
