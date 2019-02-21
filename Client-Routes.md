@@ -1,3 +1,9 @@
+All client routes are to be with BrowserRouter 
+
+
+***
+
+
 ## 📚 Students View 📚 
 
 ### /students/:id?view=weekly
