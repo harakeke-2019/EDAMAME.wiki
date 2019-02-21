@@ -12,10 +12,10 @@
 
 ### Users
 
-id | name | hash | role
----|------|------|------
-1  | Jane |   #  | facilitator
-2  | John |   #  | student
+id | name | surname | hash | role
+---|------|---------|------|------
+1  | Jane | Mane    |  #   | facilitator
+2  | John | Doncon  |  #   | student
 
 ### Cohorts
 
