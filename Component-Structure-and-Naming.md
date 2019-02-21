@@ -1,14 +1,16 @@
 ## 📚 Student View 📚
 
- StudentDashboard.jsx
- - Header.jsx
- - ProgressBar.jsx
- - OtherChildComponent?
+ StudentDashboard.jsx  
+  contains child components ...
+  - Header.jsx
+  - ProgressBar.jsx
+  - OtherChildComponent?
 
 ## 📝 Assessments View 📝
 
- Assessment.jsx
- - ChildComponent?
+ Assessment.jsx  
+  contains child components ...
+  - ChildComponent?
  
 
 ## 🔐 Auth 🔐  
