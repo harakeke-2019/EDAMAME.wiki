@@ -1,1 +1,1 @@
-![Dashboard Components](https://imgur.com/eVHjQ0Q)
+![Dashboard Components](https://i.imgur.com/eVHjQ0Q.png)
