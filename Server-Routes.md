@@ -28,6 +28,11 @@ Returns the individual assessment and form for evidence
 Updates assessment evidence information in the database
 
 `example data request used in postman here`
+
+## Other Assessment Routes  
+
+### GET /assessments  
+Returns all the assessment data
   
 ## 🔐 Auth Routes 🔐
   
