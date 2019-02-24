@@ -6,14 +6,12 @@ Gets the bundle. All other non-api routes also return the bundle.
 ## 📚 Students Dashboard View 📚
 
 ### GET /students/:id?view=modules   
-Returns the dashboard in modules view for the individual student 
-
+Returns the dashboard in modules view for the individual student:
 `example return from postman here`
   
 ## 📝 Individual Assessment View 📝
   
 ### GET /assessments/:id  
- 
 Returns the individual assessment and form for evidence:
 ```js
 [
@@ -34,10 +32,7 @@ Returns the individual assessment and form for evidence:
 ```
 
 ### PUT /assessments/:id  
-  
-  
-Updates assessment evidence information in the database
-
+Updates assessment evidence information in the database:
 ```js
 { "evidence": "new evidence",
 "date": "20191123" }
@@ -49,17 +44,14 @@ postman PUT request:
 ![https://i.ibb.co/CH0x6L1/postman-assessment-PUT-route.png](https://i.ibb.co/CH0x6L1/postman-assessment-PUT-route.png)
 
 
-This should updates the 'student_assessments'
+This should update the 'student_assessments'
 database
 ![https://i.ibb.co/BK003rT/DB.png](https://i.ibb.co/BK003rT/DB.png)
-
-
 
 ## Other Assessment Routes  
 
 ### GET /assessments  
-Returns all the assessment data  
-
+Returns all the assessment data
 ```js
 [
     {
@@ -110,16 +102,11 @@ Returns all the assessment data
 All routes prefixed with `/api/v1/auth`     
 
 ### POST /signin
-  
 Sends user sign in information
-
 `example data request used in postman here`  
-
   
 ### POST /register  
-
 Creates user registration information in the database
-
 `example data request used in postman here`
 
 ## Cohort Routes
@@ -127,7 +114,6 @@ Creates user registration information in the database
 ### GET /cohorts/:id
 
 Returns specific cohort by cohort id
-
 ```js
 {
     "id": 1,
@@ -138,9 +124,7 @@ Returns specific cohort by cohort id
 ```
 
 ### GET /cohorts
-
 Returns all cohorts in an array. Currently only returning name and year of each cohort.
-
 ```js
 [
     {
