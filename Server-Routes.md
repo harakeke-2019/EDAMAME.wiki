@@ -82,22 +82,6 @@ Returns all the assessment data
         "link": "link",
         "week_day": "weekday"
     },
-    {
-        "id": 4,
-        "title": "4. Design, build and use a relational database to persist data",
-        "module_id": 1,
-        "description": "desc",
-        "link": "link",
-        "week_day": "weekday"
-    },
-    {
-        "id": 5,
-        "title": "5. Create code which reads and writes to the filesystem",
-        "module_id": 1,
-        "description": "desc",
-        "link": "link",
-        "week_day": "weekday"
-    }
 ...
 ```
 
