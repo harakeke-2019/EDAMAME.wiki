@@ -7,7 +7,9 @@ Gets the bundle. All other non-api routes also return the bundle.
 
 ### GET /students/:id?view=modules   
 Returns the dashboard in modules view for the individual student:
-`example return from postman here`
+```js
+example return from postman here
+```
   
 ## 📝 Individual Assessment View 📝
   
