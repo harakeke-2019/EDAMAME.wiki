@@ -14,8 +14,7 @@ Returns the dashboard in modules view for the individual student
   
 ### GET /assessments/:id  
  
-Returns the individual assessment and form for evidence 
-
+Returns the individual assessment and form for evidence:
 ```js
 [
     {
