@@ -35,22 +35,31 @@ Returns the individual assessment and form for evidence:
 
 ### PUT /assessments/:id  
 Updates assessment evidence information in the database:
+
+Require PUT request (JSON) from client (note studentId is an integer):
 ```js
 { "evidence": "new evidence",
-"date": "20191123" }
+"date": "2019-01-23 09:30:05",
+"studentId": 3 }
+```
+Return response as JSON:
+```
+{
+    "notice": "Evidence has been updated!"
+}
 ```
 
-```js
-example data request used in postman here
-```
+`example data request used in postman here`
 
 postman PUT request:
-![https://i.ibb.co/CH0x6L1/postman-assessment-PUT-route.png](https://i.ibb.co/CH0x6L1/postman-assessment-PUT-route.png)
+
+![https://i.ibb.co/G0P94J0/Postman-json-body.png](https://i.ibb.co/G0P94J0/Postman-json-body.png)
 
 
 This should update the 'student_assessments'
 database
-![https://i.ibb.co/BK003rT/DB.png](https://i.ibb.co/BK003rT/DB.png)
+![https://i.ibb.co/7QPGM5g/DB.png](https://i.ibb.co/7QPGM5g/DB.png)
+
 
 ## Other Assessment Routes  
 
