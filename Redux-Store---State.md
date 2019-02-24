@@ -5,9 +5,9 @@ The overall store should look like this in Redux Dev Tools.
 `User : {}`  
 Current logged in user.  
 
-`Assessment Content : []`  
+`AssessmentContent : []`  
 All assessments.  
 
 
-`Assessment Status : []`  
+`AssessmentStatus : []`  
 Student evidence for each assessment and it's status.
