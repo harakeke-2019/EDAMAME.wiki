@@ -10,4 +10,4 @@ All assessments.
 
 
 `Assessment Status : []`  
-All assessments with the student evidence.
+Student evidence for each assessment and it's status.
