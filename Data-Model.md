@@ -14,8 +14,8 @@
 
 id | name | surname | hash | role
 ---|------|---------|------|------
-1  | Jane | Mane    |  #   | facilitator
-2  | John | Doncon  |  #   | student
+1  | Jane | Doe     |  #   | facilitator
+2  | John | Doe     |  #   | student
 
 ### Cohorts
 
