@@ -21,8 +21,7 @@ Returns the dashboard in modules view for the individual student
  
 Returns the individual assessment and form for evidence 
 
-`example return from postman here`
-[
+`[
     {
         "id": 1,
         "module_id": 1,
@@ -36,7 +35,7 @@ Returns the individual assessment and form for evidence
         "evidence": "evidence",
         "date_modified": "date"
     }
-]
+]`
 
 ### PUT /assessments/:id  
   
