@@ -65,6 +65,7 @@ database
 
 ### GET /assessments  
 Returns all the assessment data
+```js
 [
     {
         "moduleId": 1,
