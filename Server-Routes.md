@@ -40,7 +40,9 @@ Updates assessment evidence information in the database:
 "date": "20191123" }
 ```
 
-`example data request used in postman here`
+```js
+example data request used in postman here
+```
 
 postman PUT request:
 ![https://i.ibb.co/CH0x6L1/postman-assessment-PUT-route.png](https://i.ibb.co/CH0x6L1/postman-assessment-PUT-route.png)
@@ -104,12 +106,16 @@ Returns all the assessment data
 All routes prefixed with `/api/v1/auth`     
 
 ### POST /signin
-Sends user sign in information
-`example data request used in postman here`  
+Sends user sign in information:
+```js
+example data request used in postman here
+```  
   
 ### POST /register  
-Creates user registration information in the database
-`example data request used in postman here`
+Creates user registration information in the database:
+```js
+example data request used in postman here
+```
 
 ## Cohort Routes
 
