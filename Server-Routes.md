@@ -4,11 +4,6 @@ Gets the bundle. All other non-api routes also return the bundle.
 ***
 
 ## 📚 Students Dashboard View 📚
-  
-### GET /students/:id?view=weekly  
-Returns the dashboard in weekly view for the individual student 
-
-`example return from postman here`
 
 ### GET /students/:id?view=modules   
 Returns the dashboard in modules view for the individual student 
