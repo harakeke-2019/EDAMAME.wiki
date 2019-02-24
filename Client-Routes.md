@@ -6,7 +6,7 @@ All client routes are to be with BrowserRouter
 
 ## 📚 Students View 📚 
 
-### /students/:id?view=modules  
+### /student/:id?view=modules  
 
 ## 📝 Individual Assessment View 📝 
 
