@@ -21,7 +21,8 @@ Returns the dashboard in modules view for the individual student
  
 Returns the individual assessment and form for evidence 
 
-`[
+```js
+[
     {
         "id": 1,
         "module_id": 1,
@@ -35,15 +36,15 @@ Returns the individual assessment and form for evidence
         "evidence": "evidence",
         "date_modified": "date"
     }
-]`
+]
+```
 
 ### PUT /assessments/:id  
   
   
 Updates assessment evidence information in the database
 
-`example data needed from client side`
-```
+```js
 { "evidence": "new evidence",
 "date": "20191123" }
 ```
@@ -65,7 +66,7 @@ database
 ### GET /assessments  
 Returns all the assessment data  
 
-`example return from postman here`  
+```js
 [
     {
         "id": 1,
@@ -75,7 +76,6 @@ Returns all the assessment data
         "link": "link",
         "week_day": "weekday"
     },
-    
     {
         "id": 2,
         "title": "2. Use npm to manage library dependencies",
@@ -261,6 +261,8 @@ Returns all the assessment data
         "week_day": "weekday"
     }
 ]
+```
+
 ## 🔐 Auth Routes 🔐
   
 All routes prefixed with `/api/v1/auth`     
@@ -284,7 +286,7 @@ Creates user registration information in the database
 
 Returns specific cohort by cohort id
 
-```
+```js
 {
     "id": 1,
     "name": "Harakeke",
@@ -297,7 +299,7 @@ Returns specific cohort by cohort id
 
 Returns all cohorts in an array. Currently only returning name and year of each cohort.
 
-```
+```js
 [
     {
         "name": "Harakeke",
