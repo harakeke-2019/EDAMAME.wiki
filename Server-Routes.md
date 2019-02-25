@@ -36,13 +36,13 @@ Returns the individual assessment and form for evidence:
 ### PUT /assessments/:id  
 Updates assessment evidence information in the database:
 
-Require PUT request (JSON) from client (note studentId is an integer):
+Expected PUT request(JSON) from client (note: studentId is an integer):
 ```js
 { "evidence": "new evidence",
 "date": "2019-01-23 09:30:05",
 "studentId": 3 }
 ```
-Return response as JSON:
+Expected response to client (JSON):
 ```
 {
     "notice": "Evidence has been updated!"
