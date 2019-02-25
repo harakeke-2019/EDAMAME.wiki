@@ -3,7 +3,7 @@
 
 
 ***
-_NOTE: The below diagram is not up to date, please see the tables BELOW for up to date information_
+_NOTE: The below diagram is up to date (as of 4:50pm Monday), but please see the tables BELOW for up to date information_
 
 ![data model v2](https://github.com/harakeke-2019/EDAMAME/blob/dev/datamodelv2.png)
 
