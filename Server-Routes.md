@@ -332,8 +332,7 @@ Returns all the assessment data
         "exerciseTitle": "observation"
     }
 ]
-    
-    
+```  
 
 ## 🔐 Auth Routes 🔐
   
@@ -342,13 +341,41 @@ All routes prefixed with `/api/v1/auth`
 ### POST /signin
 Sends user sign in information:
 ```js
-example data request used in postman here
+{ 
+    "name": "joe",
+    "surname":"blogs",
+    "password":"1234"
+}
 ```  
-  
+This returns:
+```js
+{
+    "ok": true,
+    "message": "Authentication successful.",
+    "userId": 3,
+    "token": 
+"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywiaWF0IjoxNTUxMDY1NzM1LCJleHAiOjE1NTExNTIxMzV9.iesrC6F5pqDnSKR9xlbC4YepnpCI89Aug6iiC2WGjx0"
+}
+```
+
 ### POST /register  
 Creates user registration information in the database:
 ```js
-example data request used in postman here
+{
+    "name": "joe",
+    "surname":"blogs",
+    "role": "123",
+    "password":"1234"
+}
+```
+This returns:
+```js
+{
+    "ok": true,
+    "message": "Authentication successful.",
+    "userId": 3,
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywiaWF0IjoxNTUxMDY1NzE3LCJleHAiOjE1NTExNTIxMTd9.BJ2NgDcOmbDmxtRUc-6y1JHfjjn3qcGaCVY5VDGduJA"
+}
 ```
 
 ## Cohort Routes
