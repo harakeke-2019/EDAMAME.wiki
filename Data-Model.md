@@ -25,9 +25,9 @@ id | name      | year | campus
 
 ### Students
 
-id | user_id | cohort_id | name
----|---------|-----------|-----
-1  |    2    |     1     | John
+id | user_id | cohort_id | first_name | last_name
+---|---------|-----------|------------|-----------
+1  |    2    |     1     | John       | Smith
 
 
 ### Assessments
