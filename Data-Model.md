@@ -5,7 +5,7 @@
 ***
 _NOTE: The below diagram is not up to date, please see the tables BELOW for up to date information_
 
-![data model](https://github.com/harakeke-2019/EDAMAME/blob/master/datamodel.png)
+![data model](https://github.com/harakeke-2019/EDAMAME/blob/dev/datamodel.png)
 
 
 ***
