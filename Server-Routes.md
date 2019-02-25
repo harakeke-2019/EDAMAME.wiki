@@ -347,7 +347,7 @@ Sends user sign in information:
     "password":"1234"
 }
 ```  
-This returns:
+Success returns:
 ```js
 {
     "ok": true,
@@ -355,6 +355,12 @@ This returns:
     "userId": 3,
     "token": 
 "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywiaWF0IjoxNTUxMDY1NzM1LCJleHAiOjE1NTExNTIxMzV9.iesrC6F5pqDnSKR9xlbC4YepnpCI89Aug6iiC2WGjx0"
+}
+```
+Fail returns:
+```js
+{
+    "errorType": "INVALID_CREDENTIALS" // or similar
 }
 ```
 
@@ -368,13 +374,20 @@ Creates user registration information in the database:
     "password":"1234"
 }
 ```
-This returns:
+Success returns:
 ```js
 {
     "ok": true,
     "message": "Authentication successful.",
     "userId": 3,
     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywiaWF0IjoxNTUxMDY1NzE3LCJleHAiOjE1NTExNTIxMTd9.BJ2NgDcOmbDmxtRUc-6y1JHfjjn3qcGaCVY5VDGduJA"
+}
+```
+Fail returns:
+```js
+{
+    "ok": false,
+    "message": "User already exists." // or similar
 }
 ```
 
