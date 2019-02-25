@@ -28,7 +28,7 @@ Returns the individual assessment and form for evidence:
         "assessment_id": 1,
         "status_id": 4,
         "evidence": "evidence",
-        "date_modified": "date"
+        "date_modified": "2019-02-24 22:55:20"
     }
 ]
 ```
