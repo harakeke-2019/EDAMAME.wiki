@@ -20,5 +20,5 @@
 ## 🔐 Auth 🔐  
 
  Login.jsx  
- OtherComponents?
+ Register.jsx
 
