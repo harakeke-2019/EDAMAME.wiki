@@ -22,7 +22,6 @@ Returns the individual assessment and form for evidence:
         "module_id": 1,
         "title": "1. Use Git and terminal commands to manage a code base",
         "description": "desc",
-        "link": "link",
         "week_day": "weekday",
         "student_id": 1,
         "assessment_id": 1,
@@ -38,9 +37,11 @@ Updates assessment evidence information in the database:
 
 Expected PUT request(JSON) from client (note: studentId is an integer):
 ```js
-{ "evidence": "new evidence",
+{ 
+"evidence": "new evidence",
 "date": "2019-01-23 09:30:05",
-"studentId": 3 }
+"studentId": 3 
+}
 ```
 Expected response to client (JSON):
 ```
